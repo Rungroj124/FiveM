@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>คำนวณตัวเลข (PIXXIE Town)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>คำนวณตัวเลข (PIXXIE Town)</h1>
+    <p class="desc">ใส่ตัวเลข 4 ตัว แล้วกดคำนวณ</p>
+
+    <div class="inputs">
+      <input id="v1" type="text" placeholder="เช่น 1" >
+      <input id="v2" type="text" placeholder="เช่น 2" >
+      <input id="v3" type="text" placeholder="เช่น 3" >
+      <input id="v4" type="text" placeholder="เช่น 4" >
+    </div>
+
+    <div class="buttons">
+      <button id="calcBtn">คำนวณ</button>
+      <button id="clearBtn" class="ghost">ล้าง</button>
+    </div>
+
+    <div class="results">
+      <h2>ผลลัพธ์ทั้งหมด</h2>
+      <div id="permResult" class="perm-box">ยังไม่มีผลลัพธ์</div>
+    </div>
+
+    <div class="results">
+      <h2>ความน่าจะเป็น (10 ผลลัพธ์แรก)</h2>
+      <div id="probResult" class="prob-box">ยังไม่มีข้อมูล</div>
+    </div>
+
+    <footer>
+      <span>Ready</span>
+      <span>By : Pree Sunfyre</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
